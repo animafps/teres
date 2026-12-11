@@ -69,7 +69,7 @@ ARGS:
 
 OPTIONS:
     -n, --noui       Disable user interface (CLI only)
-    -v, --verbose... More output per occurence
+    -v, --verbose... More output per occurrence
     -q, --quiet...   Less output per occurence
     -h, --help       Print help information
     -V, --version    Print version information
